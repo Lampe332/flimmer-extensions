@@ -145,7 +145,9 @@ And `torrent/example-torrent.js`:
 ```js
 class Provider {
   async search(q) {
-    // q.query is the search text, e.g. "Some Title 2024"
+    // q.query: the search text, e.g. "Some Title 2024"
+    // also, when known: q.texts and q.names (title variants), q.imdb ("tt..."),
+    // q.type ("movie" or "tv"), q.season, q.episode, q.year and q.anime
     const res = await fetch("https://example.com/api/search?q=" + encodeURIComponent(q.query));
     if (!res.ok) return [];
     const list = await res.json();
