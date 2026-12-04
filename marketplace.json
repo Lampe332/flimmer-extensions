@@ -7,7 +7,7 @@
     "author": "flimmer-extensions",
     "description": "Braflix embed player (braflix.dev).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/braflix.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/braflix.json"
   },
   {
     "id": "cinesrc",
@@ -17,7 +17,7 @@
     "author": "flimmer-extensions",
     "description": "CineSrc embed player (cinesrc.st). No ads.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/cinesrc.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/cinesrc.json"
   },
   {
     "id": "cinezo",
@@ -27,7 +27,7 @@
     "author": "flimmer-extensions",
     "description": "Cinezo embed player (player.cinezo.live). No ads.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/cinezo.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/cinezo.json"
   },
   {
     "id": "cno",
@@ -37,7 +37,7 @@
     "author": "flimmer-extensions",
     "description": "CNO embed player (cno.to).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/cno.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/cno.json"
   },
   {
     "id": "embedapi",
@@ -47,7 +47,7 @@
     "author": "flimmer-extensions",
     "description": "Embed-API Stream embed player (watch.embed-api.stream).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/embedapi.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/embedapi.json"
   },
   {
     "id": "embedbandit",
@@ -57,7 +57,7 @@
     "author": "flimmer-extensions",
     "description": "EmbedBandit embed player (embedbandit.com). No ads.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/embedbandit.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/embedbandit.json"
   },
   {
     "id": "filmu",
@@ -67,7 +67,7 @@
     "author": "flimmer-extensions",
     "description": "Filmu embed player (embed.filmu.in).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/filmu.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/filmu.json"
   },
   {
     "id": "framextv",
@@ -77,7 +77,7 @@
     "author": "flimmer-extensions",
     "description": "FrameXTV embed player (framextv.cc).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/framextv.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/framextv.json"
   },
   {
     "id": "mapple",
@@ -87,7 +87,7 @@
     "author": "flimmer-extensions",
     "description": "Mapple embed player (mapple.uk).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/mapple.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/mapple.json"
   },
   {
     "id": "multiembed",
@@ -97,7 +97,7 @@
     "author": "flimmer-extensions",
     "description": "MultiEmbed embed player (multiembed.mov).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/multiembed.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/multiembed.json"
   },
   {
     "id": "primesrc",
@@ -107,7 +107,7 @@
     "author": "flimmer-extensions",
     "description": "PrimeSrc embed player (primesrc.me).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/primesrc.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/primesrc.json"
   },
   {
     "id": "vidcore",
@@ -117,7 +117,7 @@
     "author": "flimmer-extensions",
     "description": "VidCore embed player (vidcore.io).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidcore.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidcore.json"
   },
   {
     "id": "vidfast",
@@ -127,7 +127,7 @@
     "author": "flimmer-extensions",
     "description": "VidFast embed player (vidfast.vc).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidfast.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidfast.json"
   },
   {
     "id": "vidly",
@@ -137,7 +137,7 @@
     "author": "flimmer-extensions",
     "description": "Vidly embed player (vidly.pro).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidly.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidly.json"
   },
   {
     "id": "vidnest",
@@ -147,7 +147,7 @@
     "author": "flimmer-extensions",
     "description": "VidNest embed player (vidnest.fun).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidnest.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidnest.json"
   },
   {
     "id": "vidprime",
@@ -157,7 +157,7 @@
     "author": "flimmer-extensions",
     "description": "VidPrime embed player (vidprime.top).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidprime.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidprime.json"
   },
   {
     "id": "vidspark",
@@ -167,7 +167,7 @@
     "author": "flimmer-extensions",
     "description": "VidSpark embed player (vidspark.to).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidspark.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidspark.json"
   },
   {
     "id": "vidsrcbuzz",
@@ -177,7 +177,7 @@
     "author": "flimmer-extensions",
     "description": "VidSrc Buzz embed player (vidsrc.buzz).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidsrcbuzz.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidsrcbuzz.json"
   },
   {
     "id": "vidsrcsu",
@@ -187,7 +187,7 @@
     "author": "flimmer-extensions",
     "description": "VidSrc.su embed player (vidsrc.su).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidsrcsu.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidsrcsu.json"
   },
   {
     "id": "viduki",
@@ -197,7 +197,7 @@
     "author": "flimmer-extensions",
     "description": "Viduki embed player (www.viduki.net).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/viduki.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/viduki.json"
   },
   {
     "id": "vidzee",
@@ -207,7 +207,7 @@
     "author": "flimmer-extensions",
     "description": "VidZee embed player (player.vidzee.wtf).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidzee.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidzee.json"
   },
   {
     "id": "vidzen",
@@ -217,7 +217,7 @@
     "author": "flimmer-extensions",
     "description": "VidZen embed player (vidzen.fun).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vidzen.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vidzen.json"
   },
   {
     "id": "vixsrc",
@@ -227,7 +227,7 @@
     "author": "flimmer-extensions",
     "description": "VixSrc embed player (vixsrc.to).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/vixsrc.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/vixsrc.json"
   },
   {
     "id": "xpass",
@@ -237,7 +237,7 @@
     "author": "flimmer-extensions",
     "description": "XPass embed player (play.xpass.top).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/stream/xpass.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/stream/xpass.json"
   },
   {
     "id": "1337x",
@@ -247,7 +247,7 @@
     "author": "flimmer-extensions",
     "description": "1337x search page (HTML); magnets from the detail pages of the first 8 rows.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/1337x.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/1337x.json"
   },
   {
     "id": "animetosho",
@@ -257,7 +257,7 @@
     "author": "flimmer-extensions",
     "description": "AnimeTosho search page (HTML): exact size, magnet, seeders.",
     "lang": "ja",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/animetosho.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/animetosho.json"
   },
   {
     "id": "bitsearch",
@@ -267,7 +267,7 @@
     "author": "flimmer-extensions",
     "description": "BitSearch JSON API, sorted by seeders.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/bitsearch.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/bitsearch.json"
   },
   {
     "id": "bt4g",
@@ -277,7 +277,7 @@
     "author": "flimmer-extensions",
     "description": "BT4G RSS search (magnet as link, size in the description; no seeders).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/bt4g.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/bt4g.json"
   },
   {
     "id": "comet",
@@ -287,7 +287,7 @@
     "author": "flimmer-extensions",
     "description": "Stremio add-on comet.feels.legal: streams by IMDb id (movie, or series episode).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/comet.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/comet.json"
   },
   {
     "id": "cometweebs",
@@ -297,7 +297,7 @@
     "author": "flimmer-extensions",
     "description": "Stremio add-on cometfortheweebs.midnightignite.me: streams by IMDb id (movie, or series episode).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/cometweebs.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/cometweebs.json"
   },
   {
     "id": "dmhy",
@@ -307,7 +307,7 @@
     "author": "flimmer-extensions",
     "description": "DMHY RSS search (Chinese fansubs): magnet only, no size or seeders; first 60 items.",
     "lang": "zh",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/dmhy.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/dmhy.json"
   },
   {
     "id": "eztv",
@@ -317,7 +317,7 @@
     "author": "flimmer-extensions",
     "description": "EZTV API: TV episodes by IMDb id (season and episode needed).",
     "lang": "en",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/eztv.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/eztv.json"
   },
   {
     "id": "knaben",
@@ -327,7 +327,7 @@
     "author": "flimmer-extensions",
     "description": "Knaben meta-search (api.knaben.org), title search, sorted by seeders.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/knaben.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/knaben.json"
   },
   {
     "id": "limetorrents",
@@ -337,7 +337,7 @@
     "author": "flimmer-extensions",
     "description": "LimeTorrents search page (HTML), sorted by seeders.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/limetorrents.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/limetorrents.json"
   },
   {
     "id": "mediafusion",
@@ -347,7 +347,7 @@
     "author": "flimmer-extensions",
     "description": "Stremio add-on mediafusionfortheweebs.midnightignite.me: streams by IMDb id (movie, or series episode).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/mediafusion.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/mediafusion.json"
   },
   {
     "id": "mikan",
@@ -357,7 +357,7 @@
     "author": "flimmer-extensions",
     "description": "Mikan RSS search (Chinese fansubs): hash from the episode link, size from the enclosure.",
     "lang": "zh",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/mikan.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/mikan.json"
   },
   {
     "id": "nyaa",
@@ -367,7 +367,7 @@
     "author": "flimmer-extensions",
     "description": "Nyaa.si RSS search (anime category).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/nyaa.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/nyaa.json"
   },
   {
     "id": "peerflix",
@@ -377,7 +377,7 @@
     "author": "flimmer-extensions",
     "description": "Stremio add-on peerflix.mov: streams by IMDb id (movie, or series episode).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/peerflix.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/peerflix.json"
   },
   {
     "id": "piratebay",
@@ -387,7 +387,7 @@
     "author": "flimmer-extensions",
     "description": "The Pirate Bay (video category) through the apibay.org JSON API, by IMDb id and title.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/piratebay.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/piratebay.json"
   },
   {
     "id": "rutor",
@@ -397,7 +397,7 @@
     "author": "flimmer-extensions",
     "description": "Rutor search page (HTML, Russian releases).",
     "lang": "ru",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/rutor.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/rutor.json"
   },
   {
     "id": "subsplease",
@@ -407,7 +407,7 @@
     "author": "flimmer-extensions",
     "description": "SubsPlease API (anime): one magnet per resolution, size from the magnet.",
     "lang": "ja",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/subsplease.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/subsplease.json"
   },
   {
     "id": "therarbg",
@@ -417,7 +417,7 @@
     "author": "flimmer-extensions",
     "description": "TheRARBG JSON listing (movies, TV, anime, documentaries), by IMDb id and title.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/therarbg.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/therarbg.json"
   },
   {
     "id": "tokyotosho",
@@ -427,7 +427,7 @@
     "author": "flimmer-extensions",
     "description": "TokyoTosho RSS search, anime categories only.",
     "lang": "ja",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/tokyotosho.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/tokyotosho.json"
   },
   {
     "id": "torrentdownload",
@@ -437,7 +437,7 @@
     "author": "flimmer-extensions",
     "description": "TorrentDownload.info RSS search (size, seeds and hash in the description).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/torrentdownload.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/torrentdownload.json"
   },
   {
     "id": "torrentdownloads",
@@ -447,7 +447,7 @@
     "author": "flimmer-extensions",
     "description": "TorrentDownloads.pro RSS search; music, games, software, books, pictures and XXX are dropped.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/torrentdownloads.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/torrentdownloads.json"
   },
   {
     "id": "torrentio",
@@ -457,7 +457,7 @@
     "author": "flimmer-extensions",
     "description": "Torrentio Stremio add-on (sorted by seeders): streams by IMDb id.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/torrentio.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/torrentio.json"
   },
   {
     "id": "torrentkitty",
@@ -467,7 +467,7 @@
     "author": "flimmer-extensions",
     "description": "TorrentKitty DHT index (HTML): names, sizes (often wrong) and magnets; no seeders.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/torrentkitty.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/torrentkitty.json"
   },
   {
     "id": "torrentscsv",
@@ -477,7 +477,7 @@
     "author": "flimmer-extensions",
     "description": "Torrents-CSV search API.",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/torrentscsv.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/torrentscsv.json"
   },
   {
     "id": "torrentsdb",
@@ -487,7 +487,7 @@
     "author": "flimmer-extensions",
     "description": "Stremio add-on torrentsdb.com: streams by IMDb id (movie, or series episode).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/torrentsdb.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/torrentsdb.json"
   },
   {
     "id": "yts",
@@ -497,7 +497,7 @@
     "author": "flimmer-extensions",
     "description": "YTS movie API (three mirrors), by IMDb id or title. Movies only.",
     "lang": "en",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/yts.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/yts.json"
   },
   {
     "id": "zilean",
@@ -507,6 +507,6 @@
     "author": "flimmer-extensions",
     "description": "Zilean DMM hash list (no seeders; languages and IMDb id per entry).",
     "lang": "multi",
-    "manifestURI": "https://raw.githubusercontent.com/OWNER/flimmer-extensions/HEAD/dist/torrent/zilean.json"
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/flimmer-extensions/HEAD/dist/torrent/zilean.json"
   }
 ]
