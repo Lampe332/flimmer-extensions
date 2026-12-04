@@ -1,0 +1,14 @@
+{
+  "id": "embedbandit",
+  "name": "EmbedBandit",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "EmbedBandit embed player (embedbandit.com). No ads.",
+  "data": {
+    "no_ads": true,
+    "movie": "https://embedbandit.com/embed/movie?tmdb={tmdb}",
+    "tv": "https://embedbandit.com/embed/tv?tmdb={tmdb}&season={s}&episode={e}"
+  }
+}

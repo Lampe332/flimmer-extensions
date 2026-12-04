@@ -1,0 +1,14 @@
+{
+  "id": "embedapi",
+  "name": "Embed-API Stream",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Embed-API Stream embed player (watch.embed-api.stream).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://watch.embed-api.stream/embed/movie/{tmdb}",
+    "tv": "https://watch.embed-api.stream/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "torrentscsv",
+  "name": "Torrents-CSV",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "Torrents-CSV search API.",
+  "payloadURI": "torrent/torrentscsv.js",
+  "seeders": true,
+  "needsImdb": false,
+  "animeOnly": false,
+  "defaultOn": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cno",
+  "name": "CNO",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "CNO embed player (cno.to).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://cno.to/movie/{tmdb}",
+    "tv": ""
+  }
+}

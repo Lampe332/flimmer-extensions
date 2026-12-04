@@ -1,0 +1,15 @@
+{
+  "id": "animetosho",
+  "name": "AnimeTosho",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "ja",
+  "description": "AnimeTosho search page (HTML): exact size, magnet, seeders.",
+  "payloadURI": "torrent/animetosho.js",
+  "seeders": true,
+  "needsImdb": false,
+  "animeOnly": true,
+  "defaultOn": true
+}

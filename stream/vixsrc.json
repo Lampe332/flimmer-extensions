@@ -1,0 +1,14 @@
+{
+  "id": "vixsrc",
+  "name": "VixSrc",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VixSrc embed player (vixsrc.to).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vixsrc.to/movie/{tmdb}",
+    "tv": "https://vixsrc.to/tv/{tmdb}/{s}/{e}"
+  }
+}

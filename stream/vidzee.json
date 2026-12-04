@@ -1,0 +1,14 @@
+{
+  "id": "vidzee",
+  "name": "VidZee",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidZee embed player (player.vidzee.wtf).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://player.vidzee.wtf/embed/movie/{tmdb}",
+    "tv": "https://player.vidzee.wtf/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "vidsrcsu",
+  "name": "VidSrc.su",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidSrc.su embed player (vidsrc.su).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidsrc.su/embed/movie/{tmdb}",
+    "tv": "https://vidsrc.su/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "multiembed",
+  "name": "MultiEmbed",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "MultiEmbed embed player (multiembed.mov).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://multiembed.mov/?video_id={tmdb}&tmdb=1",
+    "tv": "https://multiembed.mov/?video_id={tmdb}&tmdb=1&s={s}&e={e}"
+  }
+}

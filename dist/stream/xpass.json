@@ -1,0 +1,14 @@
+{
+  "id": "xpass",
+  "name": "XPass",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "XPass embed player (play.xpass.top).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://play.xpass.top/e/movie/{tmdb}",
+    "tv": "https://play.xpass.top/e/tv/{tmdb}/{s}/{e}"
+  }
+}

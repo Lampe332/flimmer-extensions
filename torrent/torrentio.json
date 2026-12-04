@@ -1,0 +1,15 @@
+{
+  "id": "torrentio",
+  "name": "Torrentio",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "Torrentio Stremio add-on (sorted by seeders): streams by IMDb id.",
+  "payloadURI": "torrent/torrentio.js",
+  "seeders": true,
+  "needsImdb": true,
+  "animeOnly": false,
+  "defaultOn": true
+}

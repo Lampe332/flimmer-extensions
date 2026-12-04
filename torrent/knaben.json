@@ -1,0 +1,15 @@
+{
+  "id": "knaben",
+  "name": "Knaben",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "Knaben meta-search (api.knaben.org), title search, sorted by seeders.",
+  "payloadURI": "torrent/knaben.js",
+  "seeders": true,
+  "needsImdb": false,
+  "animeOnly": false,
+  "defaultOn": true
+}

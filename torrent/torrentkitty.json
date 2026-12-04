@@ -1,0 +1,15 @@
+{
+  "id": "torrentkitty",
+  "name": "TorrentKitty",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "TorrentKitty DHT index (HTML): names, sizes (often wrong) and magnets; no seeders.",
+  "payloadURI": "torrent/torrentkitty.js",
+  "seeders": false,
+  "needsImdb": false,
+  "animeOnly": false,
+  "defaultOn": false
+}

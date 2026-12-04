@@ -1,0 +1,14 @@
+{
+  "id": "vidcore",
+  "name": "VidCore",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidCore embed player (vidcore.io).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidcore.io/movie/{tmdb}",
+    "tv": "https://vidcore.io/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cinesrc",
+  "name": "CineSrc",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "CineSrc embed player (cinesrc.st). No ads.",
+  "data": {
+    "no_ads": true,
+    "movie": "https://cinesrc.st/embed/movie/{tmdb}",
+    "tv": "https://cinesrc.st/embed/tv/{tmdb}?s={s}&e={e}"
+  }
+}

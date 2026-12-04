@@ -1,0 +1,15 @@
+{
+  "id": "bt4g",
+  "name": "BT4G",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "BT4G RSS search (magnet as link, size in the description; no seeders).",
+  "payloadURI": "torrent/bt4g.js",
+  "seeders": false,
+  "needsImdb": false,
+  "animeOnly": false,
+  "defaultOn": true
+}

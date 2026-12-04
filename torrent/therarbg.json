@@ -1,0 +1,15 @@
+{
+  "id": "therarbg",
+  "name": "TheRARBG",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "TheRARBG JSON listing (movies, TV, anime, documentaries), by IMDb id and title.",
+  "payloadURI": "torrent/therarbg.js",
+  "seeders": true,
+  "needsImdb": false,
+  "animeOnly": false,
+  "defaultOn": true
+}

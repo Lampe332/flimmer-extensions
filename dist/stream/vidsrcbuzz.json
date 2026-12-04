@@ -1,0 +1,14 @@
+{
+  "id": "vidsrcbuzz",
+  "name": "VidSrc Buzz",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidSrc Buzz embed player (vidsrc.buzz).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidsrc.buzz/embed/movie/{tmdb}",
+    "tv": "https://vidsrc.buzz/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

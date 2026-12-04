@@ -1,0 +1,14 @@
+{
+  "id": "framextv",
+  "name": "FrameXTV",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "FrameXTV embed player (framextv.cc).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://framextv.cc/embed/movie/{tmdb}",
+    "tv": "https://framextv.cc/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

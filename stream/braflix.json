@@ -1,0 +1,14 @@
+{
+  "id": "braflix",
+  "name": "Braflix",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Braflix embed player (braflix.dev).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://braflix.dev/embed/movie/{tmdb}",
+    "tv": "https://braflix.dev/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

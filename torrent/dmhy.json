@@ -1,0 +1,15 @@
+{
+  "id": "dmhy",
+  "name": "DMHY",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "zh",
+  "description": "DMHY RSS search (Chinese fansubs): magnet only, no size or seeders; first 60 items.",
+  "payloadURI": "torrent/dmhy.js",
+  "seeders": false,
+  "needsImdb": false,
+  "animeOnly": true,
+  "defaultOn": false
+}

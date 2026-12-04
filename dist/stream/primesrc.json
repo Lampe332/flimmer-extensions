@@ -1,0 +1,14 @@
+{
+  "id": "primesrc",
+  "name": "PrimeSrc",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "PrimeSrc embed player (primesrc.me).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://primesrc.me/embed/movie?tmdb={tmdb}",
+    "tv": "https://primesrc.me/embed/tv?imdb={imdb}&season={s}&episode={e}"
+  }
+}

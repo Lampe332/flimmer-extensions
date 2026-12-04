@@ -1,0 +1,14 @@
+{
+  "id": "vidprime",
+  "name": "VidPrime",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidPrime embed player (vidprime.top).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidprime.top/movie/{tmdb}",
+    "tv": "https://vidprime.top/tv/{tmdb}/{s}/{e}"
+  }
+}

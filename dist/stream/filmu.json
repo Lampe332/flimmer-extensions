@@ -1,0 +1,14 @@
+{
+  "id": "filmu",
+  "name": "Filmu",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Filmu embed player (embed.filmu.in).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://embed.filmu.in/movie/{tmdb}",
+    "tv": "https://embed.filmu.in/tv/{tmdb}/{s}/{e}"
+  }
+}

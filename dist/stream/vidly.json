@@ -1,0 +1,14 @@
+{
+  "id": "vidly",
+  "name": "Vidly",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Vidly embed player (vidly.pro).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidly.pro/movie/{tmdb}",
+    "tv": "https://vidly.pro/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nyaa",
+  "name": "Nyaa",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "Nyaa.si RSS search (anime category).",
+  "payloadURI": "torrent/nyaa.js",
+  "seeders": true,
+  "needsImdb": false,
+  "animeOnly": false,
+  "defaultOn": true
+}

@@ -1,20 +1,49 @@
-// The Pirate Bay through the apibay.org JSON API (video category 200).
+// The Pirate Bay for Flimmer, ported from server/src/tsearch.rs (format v1, class Provider { async search(q) }).
+// q = {query, texts?, names?, imdb?, type?: 'movie'|'tv', season?, episode?}; hits: {infohash|magnet, name, size, seeders, leechers,
+// added?, fileIndex?, noSeeds?, exact?, languages?}.
+'use strict';
+// GET/POST -> text; 403/429/503 and other non-2xx answers become errors (the app rests a refusing source).
+async function getText(url, opts) {
+  const res = await fetch(url, opts);
+  const body = await res.text();
+  if (res.ok) return body;
+  if ([403, 429, 503].includes(res.status)) {
+    const why = body.includes('Just a moment') || body.includes('challenges.cloudflare.com') ? 'Cloudflare bot check' : 'access denied';
+    throw new Error('HTTP ' + res.status + ' (' + why + ')');
+  }
+  throw new Error('HTTP ' + res.status);
+}
+async function getJson(url, opts) {
+  const text = await getText(url, opts);
+  try { return JSON.parse(text); } catch (e) { throw new Error('unexpected answer (no JSON)'); }
+}
+// The search object: {query, texts?, names?, imdb?, type?: 'movie'|'tv', season?, episode?}.
+const texts = q => (Array.isArray(q.texts) && q.texts.length ? q.texts : [q.query]).filter(Boolean);
+const names = q => (Array.isArray(q.names) && q.names.length ? q.names : texts(q));
+const episodeOf = q => (Number.isInteger(q.season) && Number.isInteger(q.episode) ? [q.season, q.episode] : null);
+const queries = q => (q.imdb ? [q.imdb] : []).concat(texts(q));
+const str = (o, k) => (o && typeof o[k] === 'string' ? o[k] : '');
+// JSON number or numeric string -> integer (0 when missing), like serde's as_u64 / str parse.
+const num = v => typeof v === 'number' ? (Number.isInteger(v) && v >= 0 ? v : 0) : typeof v === 'string' && /^\+?\d+$/.test(v) ? Number(v) : 0;
+const arr = v => (Array.isArray(v) ? v : []);
+const unix = v => { const n = num(v); return n > 0 ? n : null; };
+// application/x-www-form-urlencoded (space = '+'), as reqwest's .query() writes it.
+const formEnc = s => encodeURIComponent(s).replace(/[!'()~]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase()).replace(/%20/g, '+');
+const query = params => params.map(([k, v]) => formEnc(k) + '=' + formEnc(String(v))).join('&');
+
 class Provider {
   async search(q) {
-    const url = 'https://apibay.org/q.php?q=' + encodeURIComponent(q.query) + '&cat=200';
-    const res = await fetch(url);
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const list = await res.json();
-    if (!Array.isArray(list)) throw new Error('unexpected answer');
-    return list
-      .filter(t => Number(t.id) !== 0) // "No results returned" placeholder
-      .map(t => ({
-        infohash: t.info_hash,
-        name: t.name,
-        size: Number(t.size) || 0,
-        seeders: Number(t.seeders) || 0,
-        leechers: Number(t.leechers) || 0,
-        added: Number(t.added) || null,
-      }));
+    const out = [];
+    for (const t of queries(q)) {
+      const v = await getJson('https://apibay.org/q.php?' + query([['q', t], ['cat', '200']]));
+      for (const r of arr(v)) {
+        if (num(r.id) === 0) continue; // "No results returned" placeholder
+        out.push({
+          infohash: str(r, 'info_hash'), name: str(r, 'name'), size: num(r.size), seeders: num(r.seeders), leechers: num(r.leechers),
+          exact: q.type === 'movie' && !!q.imdb && q.imdb === str(r, 'imdb'), added: unix(r.added),
+        });
+      }
+    }
+    return out;
   }
 }

@@ -1,0 +1,14 @@
+{
+  "id": "vidspark",
+  "name": "VidSpark",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidSpark embed player (vidspark.to).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidspark.to/movie/{tmdb}",
+    "tv": "https://vidspark.to/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mikan",
+  "name": "Mikan",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "zh",
+  "description": "Mikan RSS search (Chinese fansubs): hash from the episode link, size from the enclosure.",
+  "payloadURI": "torrent/mikan.js",
+  "seeders": false,
+  "needsImdb": false,
+  "animeOnly": true,
+  "defaultOn": false
+}

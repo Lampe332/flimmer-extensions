@@ -1,0 +1,14 @@
+{
+  "id": "mapple",
+  "name": "Mapple",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Mapple embed player (mapple.uk).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://mapple.uk/watch/movie/{tmdb}",
+    "tv": "https://mapple.uk/watch/tv/{tmdb}-{s}-{e}"
+  }
+}
