@@ -203,3 +203,7 @@ The link to paste is `http://127.0.0.1:8765/marketplace.local.json`.
 The extensions point at websites and services run by third parties, and this project isn't affiliated with any of them. This repository hosts no movies, shows or torrent files. It contains a list, link templates and small scripts that read public search pages.
 
 What you may access depends on where you live and on what you open. You are responsible for following the laws of your own country. None of this is legal advice.
+
+## License
+
+[GPL-3.0](LICENSE), like Flimmer itself. The recorded pages in [`tests/fixtures/`](tests/fixtures) belong to the sites they come from.
