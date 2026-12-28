@@ -1,13 +1,14 @@
 {
   "id": "cinesrc",
   "name": "CineSrc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "stream-provider",
   "author": "flimmer-extensions",
   "lang": "multi",
-  "description": "CineSrc embed player (cinesrc.st). No ads.",
+  "description": "CineSrc embed player (cinesrc.st) for movies and TV. Pop-ups are possible.",
+  "changes": "Removed the ad-free label after pop-ups appeared during playback tests.",
   "data": {
-    "no_ads": true,
+    "no_ads": false,
     "movie": "https://cinesrc.st/embed/movie/{tmdb}",
     "tv": "https://cinesrc.st/embed/tv/{tmdb}?s={s}&e={e}"
   }

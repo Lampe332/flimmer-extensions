@@ -1,0 +1,14 @@
+{
+  "id": "playapi",
+  "name": "PlayAPI",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "PlayAPI embed player (playapi.cyou). Pop-ups are possible.",
+  "data": {
+    "no_ads": false,
+    "movie": "https://playapi.cyou/embed/movie/{tmdb}",
+    "tv": "https://playapi.cyou/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

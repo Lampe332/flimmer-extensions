@@ -1,7 +1,7 @@
 {
   "id": "animetosho",
   "name": "AnimeTosho",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "torrent-provider",
   "author": "flimmer-extensions",
   "language": "javascript",
@@ -11,5 +11,6 @@
   "seeders": true,
   "needsImdb": false,
   "animeOnly": true,
-  "defaultOn": true
+  "defaultOn": true,
+  "changes": "Skip requests when Flimmer explicitly disables anime search."
 }

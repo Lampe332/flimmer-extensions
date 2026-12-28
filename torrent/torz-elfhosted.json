@@ -1,0 +1,15 @@
+{
+  "id": "torz-elfhosted",
+  "name": "StremThru Torz (ElfHosted)",
+  "version": "1.0.0",
+  "type": "torrent-provider",
+  "author": "flimmer-extensions",
+  "language": "javascript",
+  "lang": "multi",
+  "description": "StremThru Torz on stremthru.elfhosted.com. P2P search by IMDb ID for movies and individual TV episodes. Audio flags exclude subtitles.",
+  "payloadURI": "torrent/torz-elfhosted.js",
+  "seeders": true,
+  "needsImdb": true,
+  "animeOnly": false,
+  "defaultOn": true
+}

@@ -1,38 +1,65 @@
-# flimmer-extensions
+# Flimmer Marketplace
 
-An extension marketplace for [Flimmer](https://github.com/Lampe332/flimmer), the movie and TV app for Windows and Android.
+Choose from 10 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. Six stream providers cover both movies and TV shows.
 
-![Settings, Sources in Flimmer with the marketplace link added](docs/add-marketplace.jpg)
+## Add the marketplace
 
-## Add it
+Copy this link into **Settings → Sources → Marketplace links** in Flimmer.
 
-1. In Flimmer, open **Settings, Sources**.
-2. Paste `https://github.com/Lampe332/flimmer-extensions` and press **Add**.
-3. Install what you want from the list.
-
-Flimmer looks for updates once a day. Connected devices get the same extensions through sync.
-
-## What an extension can do
-
-- **Stream providers** are link templates. They contain no code.
-- **Torrent sources** are small scripts. They run in a sandbox with 64 MB of memory and 30 seconds per search. They can load web pages, but can't touch your files or start programs.
-
-The sandbox protects your PC. It says nothing about whether a source is any good, and third-party sites can change or vanish at any time.
-
-## Write your own
-
-Flimmer has a builder under **Settings, Sources**, with templates and a test run. The format is described in [EXTENSIONS.md](https://github.com/Lampe332/flimmer/blob/main/docs/EXTENSIONS.md).
-
-To publish from a fork, put your files in `stream/` or `torrent/` and run:
-
-```
-node tools/build.mjs <github-user>
+```text
+https://github.com/Lampe332/flimmer-extensions
 ```
 
-That writes `marketplace.json` and `dist/`. Don't edit those by hand.
+1. Press **Add**. The **Marketplace** tab lists the available extensions.
+2. Press **Install** next to a provider. Try **VidRift** for movies and TV, then add **VixSrc** as a second option.
+3. Open a movie or episode in Flimmer to see which sources have a result for it.
 
-## Legal
+On Android, use [Flimmer 1.5.1 or newer](https://github.com/Lampe332/flimmer/releases/latest) for Braflix and VixSrc. This version recognizes playlist links those sites use. Android works on its own. If you pair it with a PC, marketplace links and installed extensions sync between them.
 
-The extensions point at websites run by third parties. This project has nothing to do with them and hosts no movies, shows or torrent files. What you may open depends on where you live, and following the law there is up to you.
+## Already using this link?
 
-[GPL-3.0](LICENSE). The recorded pages in `tests/fixtures/` belong to the sites they come from.
+Keep it. Flimmer checks for extension updates daily. In **Settings → Sources**, choose **Update all** when updates are available. Open **Installed** to switch off or delete old providers you no longer want. Removing an entry from the catalog leaves installed copies in place.
+
+## Stream providers
+
+| What you can open | Providers |
+| --- | --- |
+| Movies and TV episodes | CineSrc, PlayAPI, VidCore (vidcore.io), Vidora.ac, VidRift, VixSrc |
+| Movies only | Braflix, EmbedBandit, FrameXTV, VidRock |
+
+The four movie-only providers skip TV searches because their episode links proved unreliable. If an episode is missing, try another provider. Availability and audio languages vary by title, region and device.
+
+## Torrent search
+
+| What you want to find | Providers |
+| --- | --- |
+| Search by name | BT4G, Knaben, Zilean |
+| Movies and episodes by IMDb ID | Comet, MediaFusion, StremThru Torz (ElfHosted), TorrentsDB |
+| Individual TV episodes by IMDb ID | EZTV |
+| Anime | AnimeTosho, Nyaa |
+
+Open a title or episode in Flimmer for searches that need an IMDb ID. Flimmer supplies the ID. A search result alone says nothing about whether peers are online. Flimmer requires a WireGuard configuration for torrent transfers by default.
+
+## How it works
+
+Stream providers contain URL templates. Torrent extensions run JavaScript in Flimmer's sandbox. Both contact third-party sites, which can see requests and may change or go offline. Flimmer checks each extension against the SHA-256 digest in [the catalog](marketplace.json) when you install it.
+
+This marketplace is maintained separately from the app. If a provider stops working, [report it here](https://github.com/Lampe332/flimmer-extensions/issues) with the provider, platform, Flimmer version and an example title or episode. Leave out keys, cookies and private links.
+
+## Build and test a fork
+
+See the [extension format](https://github.com/Lampe332/flimmer/blob/main/docs/EXTENSIONS.md). Edit files under `stream/` or `torrent/`, then run these commands from the repository root with Node.js 24.
+
+```sh
+node tools/build.mjs
+node tests/marketplace.mjs
+node tests/torz-elfhosted.mjs
+```
+
+The build writes `marketplace.json`, `marketplace.local.json` and the manifests under `dist/`. The tests check the files over local HTTP and run the scripts against sample responses. They do not check live site availability.
+
+For a local preview, run `node tools/serve.mjs` and add `http://127.0.0.1:8767/marketplace.json` in Flimmer on the same computer. To publish a fork, commit the generated files with your changes. The catalog uses relative paths, so your fork's GitHub link works without editing URLs.
+
+## License
+
+[GPL-3.0](LICENSE). Recorded responses in [tests/fixtures](tests/fixtures) belong to their respective sites. This repository hosts no movies, shows or torrent files. Use sources only for content you have the right to access and share.

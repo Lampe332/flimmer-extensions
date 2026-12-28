@@ -1,14 +1,15 @@
 {
   "id": "embedbandit",
   "name": "EmbedBandit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "stream-provider",
   "author": "flimmer-extensions",
   "lang": "multi",
-  "description": "EmbedBandit embed player (embedbandit.com). No ads.",
+  "description": "EmbedBandit (embedbandit.com). Movies only. Pop-ups are possible.",
   "data": {
-    "no_ads": true,
+    "no_ads": false,
     "movie": "https://embedbandit.com/embed/movie?tmdb={tmdb}",
-    "tv": "https://embedbandit.com/embed/tv?tmdb={tmdb}&season={s}&episode={e}"
-  }
+    "tv": ""
+  },
+  "changes": "Disabled TV links after repeated episode mismatches. Removed the ad-free label."
 }

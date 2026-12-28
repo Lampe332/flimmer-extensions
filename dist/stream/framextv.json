@@ -1,14 +1,15 @@
 {
   "id": "framextv",
   "name": "FrameXTV",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "stream-provider",
   "author": "flimmer-extensions",
+  "description": "FrameXTV embed player (framextv.cc). Movies only.",
   "lang": "multi",
-  "description": "FrameXTV embed player (framextv.cc).",
   "data": {
     "no_ads": false,
     "movie": "https://framextv.cc/embed/movie/{tmdb}",
-    "tv": "https://framextv.cc/embed/tv/{tmdb}/{s}/{e}"
-  }
+    "tv": ""
+  },
+  "changes": "Disabled TV links after a reproducible segment error on episode playback."
 }

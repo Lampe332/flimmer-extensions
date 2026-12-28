@@ -44,12 +44,20 @@ const FIELD = /<title>([\s\S]*?)<\/title>[\s\S]*?<nyaa:seeders>(\d+)<[\s\S]*?<ny
 
 class Provider {
   async search(q) {
-    const out = [];
-    for (const t of texts(q)) {
+    if (q.anime === false) return [];
+    const out = [], seen = new Set();
+    const terms = texts(q), ep = episodeOf(q), title = names(q)[0];
+    // Anime releases often use "Show - 03" rather than "Show S01E03".
+    const queries = ep && title && ep[0] === 1
+      ? [terms[0], title + ' ' + String(ep[1]).padStart(2, '0')]
+      : terms;
+    for (const t of new Set(queries.filter(Boolean))) {
       const xml = await getText('https://nyaa.si/?' + query([['page', 'rss'], ['q', t], ['c', '1_0'], ['f', '0']]));
       for (const item of xml.split('<item>').slice(1)) {
         const c = FIELD.exec(item);
-        if (c) out.push({ infohash: c[4], name: unescape(c[1]), size: parseSize(c[5]), seeders: Number(c[2]), leechers: Number(c[3]) });
+        if (!c || seen.has(c[4].toLowerCase())) continue;
+        seen.add(c[4].toLowerCase());
+        out.push({ infohash: c[4], name: unescape(c[1]), size: parseSize(c[5]), seeders: Number(c[2]), leechers: Number(c[3]) });
       }
     }
     return out;

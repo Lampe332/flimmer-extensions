@@ -97,6 +97,8 @@ const hits = html => items(html, 'home_list_entry').flatMap(row => {
 
 class Provider {
   async search(q) {
+    // Flimmer sets anime=false on non-anime titles and ordinary free searches.
+    if (q.anime === false) return [];
     const out = [];
     for (const t of animeQueries(q)) out.push(...hits(await getText('https://animetosho.org/search?' + query([['q', t]]))));
     return out;

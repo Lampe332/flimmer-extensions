@@ -1,0 +1,14 @@
+{
+  "id": "vidrift",
+  "name": "VidRift",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "description": "VidRift embed player (embed.vidrift.net).",
+  "lang": "multi",
+  "data": {
+    "no_ads": false,
+    "movie": "https://embed.vidrift.net/embed/movie/{tmdb}?autoplay=1",
+    "tv": "https://embed.vidrift.net/embed/tv/{tmdb}/{s}/{e}?autoplay=1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "vidrock",
+  "name": "VidRock",
+  "version": "1.0.1",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidRock embed player (vidrock.net). Movies only. Pop-ups are possible.",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidrock.net/movie/{tmdb}",
+    "tv": ""
+  },
+  "changes": "Disabled series links after repeatable playback failures on several episodes."
+}

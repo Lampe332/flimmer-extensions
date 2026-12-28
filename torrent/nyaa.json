@@ -1,7 +1,7 @@
 {
   "id": "nyaa",
   "name": "Nyaa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "torrent-provider",
   "author": "flimmer-extensions",
   "language": "javascript",
@@ -10,6 +10,7 @@
   "payloadURI": "torrent/nyaa.js",
   "seeders": true,
   "needsImdb": false,
-  "animeOnly": false,
-  "defaultOn": true
+  "animeOnly": true,
+  "defaultOn": true,
+  "changes": "Skip non-anime searches and also try the common numbered anime release name."
 }
