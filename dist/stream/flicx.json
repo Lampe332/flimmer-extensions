@@ -1,0 +1,14 @@
+{
+  "id": "flicx",
+  "name": "Flicx (fli.cx)",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "description": "Experimental Flicx movies and TV via Beamcube. Requests German subtitles when available. Playback may fail on some networks.",
+  "lang": "multi",
+  "data": {
+    "no_ads": false,
+    "movie": "https://embed.beamcube.top/embed/movie/{tmdb}?autoplay=1&sub=de",
+    "tv": "https://embed.beamcube.top/embed/tv/{tmdb}/{s}/{e}?autoplay=1&sub=de&next=0&episodes=0"
+  }
+}

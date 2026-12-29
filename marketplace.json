@@ -33,6 +33,17 @@
     "sha256": "33fb1f2378391f705df5b5fb60f9c0c381437bcbb301096f7373619cdbaf2200"
   },
   {
+    "id": "flicx",
+    "name": "Flicx (fli.cx)",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Experimental Flicx movies and TV via Beamcube. Requests German subtitles when available. Playback may fail on some networks.",
+    "lang": "multi",
+    "manifestURI": "dist/stream/flicx.json",
+    "sha256": "78f5a6781d80d9258b7e1febea949d75398efe375f081e17d70578fa4a48b5db"
+  },
+  {
     "id": "framextv",
     "name": "FrameXTV",
     "version": "1.0.1",

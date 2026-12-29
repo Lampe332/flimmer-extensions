@@ -28,7 +28,7 @@ try {
   }
   const scripts = {};
   const streams = entries.filter(e => e.type === 'stream-provider').map(e => e.id);
-  for (const id of ['framextv','vidrift','watchly']) assert.ok(streams.includes(id));
+  for (const id of ['flicx','framextv','vidrift','watchly']) assert.ok(streams.includes(id));
   for (const id of ["vidnext", "vidcoreorg"]) assert.ok(!streams.includes(id));
   for (const [i, e] of entries.entries()) {
     assert.deepEqual(local[i], {...e, manifestURI:'http://127.0.0.1:8767/' + e.manifestURI});
@@ -43,7 +43,7 @@ try {
         assert.equal(m.data.tv, '');
         assert.equal(m.data.no_ads, false);
       }
-      if (m.id === 'watchly') assert.ok(m.data.movie && m.data.tv);
+      if (['flicx','watchly'].includes(m.id)) assert.ok(m.data.movie && m.data.tv);
       if (m.id === 'cinesrc') assert.equal(m.data.no_ads, false);
       for (const key of ['movie','tv']) {
         const t = m.data[key];
@@ -52,6 +52,12 @@ try {
         if (key === 'tv') {assert.match(t,/\{s\}/);assert.match(t,/\{e\}/);}
         const link = new URL(t.replaceAll('{tmdb}','1396').replaceAll('{imdb}','tt0903747').replaceAll('{s}','2').replaceAll('{e}','4'));
         assert.equal(link.protocol,'https:');
+        if (m.id === 'flicx') {
+          assert.equal(m.data.no_ads, false);
+          assert.equal(link.href, key === 'movie'
+            ? 'https://embed.beamcube.top/embed/movie/1396?autoplay=1&sub=de'
+            : 'https://embed.beamcube.top/embed/tv/1396/2/4?autoplay=1&sub=de&next=0&episodes=0');
+        }
         if (m.id === 'watchly') {
           assert.equal(m.data.no_ads, false);
           assert.equal(link.href, key === 'movie'

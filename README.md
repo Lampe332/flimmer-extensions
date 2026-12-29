@@ -1,6 +1,6 @@
 # Flimmer Marketplace
 
-Choose from 11 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. Seven stream providers cover both movies and TV shows.
+Choose from 12 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. Eight stream providers cover both movies and TV shows.
 
 ## Add the marketplace
 
@@ -24,12 +24,14 @@ Keep it. Flimmer checks for extension updates daily. In **Settings → Sources**
 
 | What you can open | Providers |
 | --- | --- |
-| Movies and TV episodes | CineSrc, PlayAPI, VidCore (vidcore.io), Vidora.ac, VidRift, VixSrc, Watchly (experimental) |
+| Movies and TV episodes | CineSrc, Flicx (experimental), PlayAPI, VidCore (vidcore.io), Vidora.ac, VidRift, VixSrc, Watchly (experimental) |
 | Movies only | Braflix, EmbedBandit, FrameXTV, VidRock |
 
 The four movie-only providers skip TV searches because their episode links proved unreliable. If an episode is missing, try another provider. Availability and audio languages vary by title, region and device.
 
-In the Watchly player, open **Sources** to try Venus or another available server. Use **Audio** and **Subtitles** for language options. The standard Flimmer scanner only receives tracks included in the detected stream. Watchly may return 403-BAD VPN on some networks.
+[Flicx](https://fli.cx/) links to the [Beamcube player](https://embed.beamcube.top/). The extension requests German subtitles when available and leaves episode changes to Flimmer. The standard Flimmer scanner only receives tracks included in the detected stream.
+
+In the Watchly player, open **Sources** to try Venus or another available server. Use **Audio** and **Subtitles** for language options. Watchly may return 403-BAD VPN on some networks.
 
 ## Torrent search
 
@@ -59,6 +61,8 @@ node tests/torz-elfhosted.mjs
 ```
 
 The build writes `marketplace.json`, `marketplace.local.json` and the manifests under `dist/`. The tests check the files over local HTTP and run the scripts against sample responses. They do not check live site availability.
+
+Run `node tests/flicx-live.mjs` separately to check movie and episode links against Beamcube's public availability API and player pages. A matching title can still fail to play if a video host is unavailable.
 
 For a local preview, run `node tools/serve.mjs` and add `http://127.0.0.1:8767/marketplace.json` in Flimmer on the same computer. To publish a fork, commit the generated files with your changes. The catalog uses relative paths, so your fork's GitHub link works without editing URLs.
 
