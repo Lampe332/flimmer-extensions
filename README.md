@@ -31,7 +31,7 @@ The four movie-only providers skip TV searches because their episode links prove
 
 [Flicx](https://fli.cx/) links to the [Beamcube player](https://embed.beamcube.top/). The extension requests German subtitles when available and leaves episode changes to Flimmer. The standard Flimmer scanner only receives tracks included in the detected stream.
 
-In the Watchly player, open **Sources** to try Venus or another available server. Use **Audio** and **Subtitles** for language options. Watchly may return 403-BAD VPN on some networks.
+Watchly and Flicx play in Flimmer's own player. Flimmer builds with Watchly server selection prefer Venus. Use the Watchly menu above the source list to try another server. If a switch fails, Flimmer keeps the current stream. The scanner also looks for a German Watchly subtitle track and falls back to English. Server availability and subtitle coverage vary by episode. Watchly may return 403-BAD VPN on some networks.
 
 ## Torrent search
 
