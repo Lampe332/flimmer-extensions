@@ -110,6 +110,17 @@
     "sha256": "7102f9a2becbb980c8e6706ac2db7e0c7f978f23243cac5919011c6d40305ab0"
   },
   {
+    "id": "watchly",
+    "name": "Watchly",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Watchly (watchly.bz) for movies and TV. Experimental. Servers, audio and subtitles vary by title. Some networks are blocked.",
+    "lang": "multi",
+    "manifestURI": "http://127.0.0.1:8767/dist/stream/watchly.json",
+    "sha256": "5a4f65d1f9fcc13a9e7811e7a9e7d960d2e96582cb7dce72de25081b9587b37e"
+  },
+  {
     "id": "animetosho",
     "name": "AnimeTosho",
     "version": "1.0.1",

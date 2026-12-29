@@ -28,7 +28,7 @@ try {
   }
   const scripts = {};
   const streams = entries.filter(e => e.type === 'stream-provider').map(e => e.id);
-  for (const id of ['framextv','vidrift']) assert.ok(streams.includes(id));
+  for (const id of ['framextv','vidrift','watchly']) assert.ok(streams.includes(id));
   for (const id of ["vidnext", "vidcoreorg"]) assert.ok(!streams.includes(id));
   for (const [i, e] of entries.entries()) {
     assert.deepEqual(local[i], {...e, manifestURI:'http://127.0.0.1:8767/' + e.manifestURI});
@@ -43,6 +43,7 @@ try {
         assert.equal(m.data.tv, '');
         assert.equal(m.data.no_ads, false);
       }
+      if (m.id === 'watchly') assert.ok(m.data.movie && m.data.tv);
       if (m.id === 'cinesrc') assert.equal(m.data.no_ads, false);
       for (const key of ['movie','tv']) {
         const t = m.data[key];
@@ -51,6 +52,12 @@ try {
         if (key === 'tv') {assert.match(t,/\{s\}/);assert.match(t,/\{e\}/);}
         const link = new URL(t.replaceAll('{tmdb}','1396').replaceAll('{imdb}','tt0903747').replaceAll('{s}','2').replaceAll('{e}','4'));
         assert.equal(link.protocol,'https:');
+        if (m.id === 'watchly') {
+          assert.equal(m.data.no_ads, false);
+          assert.equal(link.href, key === 'movie'
+            ? 'https://watchly.bz/movie/1396/watch'
+            : 'https://watchly.bz/tv/1396/watch?season=2&episode=4');
+        }
       }
     } else {
       assert.equal(m.payloadURI,undefined);

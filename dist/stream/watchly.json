@@ -1,0 +1,14 @@
+{
+  "id": "watchly",
+  "name": "Watchly",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "description": "Watchly (watchly.bz) for movies and TV. Experimental. Servers, audio and subtitles vary by title. Some networks are blocked.",
+  "lang": "multi",
+  "data": {
+    "no_ads": false,
+    "movie": "https://watchly.bz/movie/{tmdb}/watch",
+    "tv": "https://watchly.bz/tv/{tmdb}/watch?season={s}&episode={e}"
+  }
+}
