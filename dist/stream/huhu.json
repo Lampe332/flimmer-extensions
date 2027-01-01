@@ -1,0 +1,16 @@
+{
+  "id": "huhu",
+  "name": "HUHU",
+  "version": "1.1.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "description": "Experimental. Requires Flimmer 1.5.4 or later. German sources for movies and individual TV episodes. Host availability and actual resolution vary.",
+  "minAppVersion": "1.5.4",
+  "lang": "de",
+  "data": {
+    "no_ads": false,
+    "lookup": "huhu",
+    "movie": "https://huhu.to/vod/source/video/tmdb:{tmdb}.json",
+    "tv": "https://huhu.to/vod/source/video/tmdb:{tmdb}:{s}:{e}.json"
+  }
+}

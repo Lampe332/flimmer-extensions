@@ -1,0 +1,16 @@
+{
+  "id": "kellerkino",
+  "name": "KellerKino",
+  "version": "1.1.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "description": "Experimental. Requires Flimmer 1.5.4 or later. German movie pages matched by IMDb ID. The host may need manual interaction. Automatic playback is unreliable.",
+  "minAppVersion": "1.5.4",
+  "lang": "de",
+  "data": {
+    "no_ads": false,
+    "lookup": "kellerkino",
+    "movie": "https://www.mhub.mx/tmdb/item/video/tmdb:{tmdb}.json?language=de",
+    "tv": ""
+  }
+}
