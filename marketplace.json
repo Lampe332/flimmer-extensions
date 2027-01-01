@@ -66,6 +66,39 @@
     "sha256": "00341dcba6b9e36a91bbc71a7486def2b9ac045137def6f5c6879e3947187933"
   },
   {
+    "id": "gokino",
+    "name": "GoKino",
+    "version": "1.1.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Experimental. Requires Flimmer 1.5.4 or later. Russian movies. Audio tracks, quality and availability vary by title.",
+    "lang": "ru",
+    "manifestURI": "dist/stream/gokino.json",
+    "sha256": "ca51aecacaecd21ccd18ce1208fd8f89fe523fcaa5c93f75710090b2bd70e3f6"
+  },
+  {
+    "id": "huhu",
+    "name": "HUHU",
+    "version": "1.1.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Experimental. Requires Flimmer 1.5.4 or later. German sources for movies and individual TV episodes. Host availability and actual resolution vary.",
+    "lang": "de",
+    "manifestURI": "dist/stream/huhu.json",
+    "sha256": "f0db3ba90021a01a386d950d89428dae3495a2da83f1674a8359e8152915fce3"
+  },
+  {
+    "id": "kellerkino",
+    "name": "KellerKino",
+    "version": "1.1.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Experimental. Requires Flimmer 1.5.4 or later. German movie pages matched by IMDb ID. The host may need manual interaction. Automatic playback is unreliable.",
+    "lang": "de",
+    "manifestURI": "dist/stream/kellerkino.json",
+    "sha256": "e33a1d1eff8ccc0156149b2a83715c5bfeedf59e46bc1f43fdbab0fd07c728fc"
+  },
+  {
     "id": "mapple",
     "name": "Mapple",
     "version": "1.0.0",
@@ -229,6 +262,17 @@
     "lang": "multi",
     "manifestURI": "dist/stream/watchly.json",
     "sha256": "5a4f65d1f9fcc13a9e7811e7a9e7d960d2e96582cb7dce72de25081b9587b37e"
+  },
+  {
+    "id": "zona-hd",
+    "name": "Zona-HD",
+    "version": "1.1.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Experimental. Requires Flimmer 1.5.4 or later. Russian movie pages. The scanner may find a preview instead of the full film.",
+    "lang": "ru",
+    "manifestURI": "dist/stream/zona-hd.json",
+    "sha256": "cf0bd4c344aa7f1520d1d51f67180540dcafb47d1b7fcaefab261fe61008f397"
   },
   {
     "id": "animetosho",

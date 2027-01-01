@@ -29,10 +29,10 @@ try {
   const scripts = {};
   const streams = entries.filter(e => e.type === 'stream-provider').map(e => e.id);
   const movieAndTV = [
-    'cinesrc','cinezo','flicx','mapple','playapi','vidcore','vidfast','vidnest','vidoraac',
+    'cinesrc','cinezo','flicx','huhu','mapple','playapi','vidcore','vidfast','vidnest','vidoraac',
     'vidprime','vidrift','vidsrcbuzz','vidsrcsu','viduki','vidzen','vixsrc','watchly'
   ];
-  const movieOnly = ['braflix','embedbandit','vidrock','framextv'];
+  const movieOnly = ['braflix','embedbandit','vidrock','framextv','gokino','kellerkino','zona-hd'];
   for (const id of [...movieAndTV, ...movieOnly]) assert.ok(streams.includes(id), 'Missing stream provider: ' + id);
   for (const id of ["vidnext", "vidcoreorg"]) assert.ok(!streams.includes(id));
   for (const [i, e] of entries.entries()) {
@@ -50,6 +50,18 @@ try {
       }
       if (movieAndTV.includes(m.id)) assert.ok(m.data.movie && m.data.tv, m.id);
       if (m.id === 'cinesrc') assert.equal(m.data.no_ads, false);
+      if (['huhu','gokino','kellerkino','zona-hd'].includes(m.id)) {
+        assert.equal(m.data.lookup, m.id);
+        assert.equal(m.minAppVersion, '1.5.4');
+        assert.equal(m.data.no_ads, false);
+        assert.equal(m.lang, ['huhu','kellerkino'].includes(m.id) ? 'de' : 'ru');
+        if (m.id === 'huhu') {
+          assert.equal(m.data.movie, 'https://huhu.to/vod/source/video/tmdb:{tmdb}.json');
+          assert.equal(m.data.tv, 'https://huhu.to/vod/source/video/tmdb:{tmdb}:{s}:{e}.json');
+        } else {
+          assert.equal(m.data.movie, 'https://www.mhub.mx/tmdb/item/video/tmdb:{tmdb}.json?language=' + m.lang);
+        }
+      }
       for (const key of ['movie','tv']) {
         const t = m.data[key];
         if (!t) continue;

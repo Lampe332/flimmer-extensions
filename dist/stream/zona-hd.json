@@ -1,0 +1,16 @@
+{
+  "id": "zona-hd",
+  "name": "Zona-HD",
+  "version": "1.1.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "description": "Experimental. Requires Flimmer 1.5.4 or later. Russian movie pages. The scanner may find a preview instead of the full film.",
+  "minAppVersion": "1.5.4",
+  "lang": "ru",
+  "data": {
+    "no_ads": false,
+    "lookup": "zona-hd",
+    "movie": "https://www.mhub.mx/tmdb/item/video/tmdb:{tmdb}.json?language=ru",
+    "tv": ""
+  }
+}
