@@ -1,0 +1,14 @@
+{
+  "id": "vidnest",
+  "name": "VidNest",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidNest embed player (vidnest.fun).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidnest.fun/movie/{tmdb}",
+    "tv": "https://vidnest.fun/tv/{tmdb}/{s}/{e}"
+  }
+}

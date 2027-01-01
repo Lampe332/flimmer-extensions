@@ -1,6 +1,6 @@
 # Flimmer Marketplace
 
-Choose from 12 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. Eight stream providers cover both movies and TV shows.
+Choose from 21 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. Of the 21 stream providers, 17 have links for both movies and TV episodes.
 
 ## Add the marketplace
 
@@ -24,7 +24,7 @@ Keep it. Flimmer checks for extension updates daily. In **Settings → Sources**
 
 | What you can open | Providers |
 | --- | --- |
-| Movies and TV episodes | CineSrc, Flicx (experimental), PlayAPI, VidCore (vidcore.io), Vidora.ac, VidRift, VixSrc, Watchly (experimental) |
+| Movies and TV episodes | CineSrc, Cinezo, Flicx (experimental), Mapple, PlayAPI, VidCore (vidcore.io), VidFast, VidNest, Vidora.ac, VidPrime, VidRift, VidSrc Buzz, VidSrc.su, Viduki, VidZen, VixSrc, Watchly (experimental) |
 | Movies only | Braflix, EmbedBandit, FrameXTV, VidRock |
 
 The four movie-only providers skip TV searches because their episode links proved unreliable. If an episode is missing, try another provider. Availability and audio languages vary by title, region and device.

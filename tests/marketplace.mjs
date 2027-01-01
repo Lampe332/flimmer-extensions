@@ -28,7 +28,12 @@ try {
   }
   const scripts = {};
   const streams = entries.filter(e => e.type === 'stream-provider').map(e => e.id);
-  for (const id of ['flicx','framextv','vidrift','watchly']) assert.ok(streams.includes(id));
+  const movieAndTV = [
+    'cinesrc','cinezo','flicx','mapple','playapi','vidcore','vidfast','vidnest','vidoraac',
+    'vidprime','vidrift','vidsrcbuzz','vidsrcsu','viduki','vidzen','vixsrc','watchly'
+  ];
+  const movieOnly = ['braflix','embedbandit','vidrock','framextv'];
+  for (const id of [...movieAndTV, ...movieOnly]) assert.ok(streams.includes(id), 'Missing stream provider: ' + id);
   for (const id of ["vidnext", "vidcoreorg"]) assert.ok(!streams.includes(id));
   for (const [i, e] of entries.entries()) {
     assert.deepEqual(local[i], {...e, manifestURI:'http://127.0.0.1:8767/' + e.manifestURI});
@@ -38,12 +43,12 @@ try {
     const m = JSON.parse(text);
     for (const field of ['id','type','name','version','description','author','lang']) assert.equal(e[field],m[field]);
     if (m.type === 'stream-provider') {
-      if (['braflix','embedbandit','vidrock','framextv'].includes(m.id)) {
+      if (movieOnly.includes(m.id)) {
         assert.ok(m.data.movie);
         assert.equal(m.data.tv, '');
         assert.equal(m.data.no_ads, false);
       }
-      if (['flicx','watchly'].includes(m.id)) assert.ok(m.data.movie && m.data.tv);
+      if (movieAndTV.includes(m.id)) assert.ok(m.data.movie && m.data.tv, m.id);
       if (m.id === 'cinesrc') assert.equal(m.data.no_ads, false);
       for (const key of ['movie','tv']) {
         const t = m.data[key];

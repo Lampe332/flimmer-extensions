@@ -22,6 +22,17 @@
     "sha256": "e772963f8dba6012affb6681d9e37002546b0e5ecbcc4205d403dd5929082396"
   },
   {
+    "id": "cinezo",
+    "name": "Cinezo",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Cinezo embed player (player.cinezo.live). No ads.",
+    "lang": "multi",
+    "manifestURI": "dist/stream/cinezo.json",
+    "sha256": "b438dec1c4af5021c20118b8594cbf9a320a3e222dc4cbba8fa93d89f8c8228f"
+  },
+  {
     "id": "embedbandit",
     "name": "EmbedBandit",
     "version": "1.0.1",
@@ -55,6 +66,17 @@
     "sha256": "00341dcba6b9e36a91bbc71a7486def2b9ac045137def6f5c6879e3947187933"
   },
   {
+    "id": "mapple",
+    "name": "Mapple",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Mapple embed player (mapple.uk).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/mapple.json",
+    "sha256": "aae6313b88069285d4fd7595a1cdad7c5c30d96bdfcaf287e80e078272dce5a2"
+  },
+  {
     "id": "playapi",
     "name": "PlayAPI",
     "version": "1.0.0",
@@ -77,6 +99,28 @@
     "sha256": "89d2983bb0aaa1461acb6f9c36093e7d77c60679887ba443005fb4e826aba9e3"
   },
   {
+    "id": "vidfast",
+    "name": "VidFast",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "VidFast embed player (vidfast.vc).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/vidfast.json",
+    "sha256": "c870ed13a6d8a7adba5bcca8a64072b2b902d9eec3ceabdcfe5f59170215c431"
+  },
+  {
+    "id": "vidnest",
+    "name": "VidNest",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "VidNest embed player (vidnest.fun).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/vidnest.json",
+    "sha256": "0e24ae9e7e915b96c5ba994d74bc0a1b4287387b437c8f9ac1219b66d342bcdd"
+  },
+  {
     "id": "vidoraac",
     "name": "Vidora.ac",
     "version": "1.0.0",
@@ -86,6 +130,17 @@
     "lang": "multi",
     "manifestURI": "dist/stream/vidoraac.json",
     "sha256": "f12c03c2c3f2d58f0f779bb627aaebea688d52cb9e8943393cf06e7bce158b3a"
+  },
+  {
+    "id": "vidprime",
+    "name": "VidPrime",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "VidPrime embed player (vidprime.top).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/vidprime.json",
+    "sha256": "c5ba10109f45143c6be1f5d3ae927fc7f16e06200f0da822bf8170e99708f628"
   },
   {
     "id": "vidrift",
@@ -108,6 +163,50 @@
     "lang": "multi",
     "manifestURI": "dist/stream/vidrock.json",
     "sha256": "8b8ceb3f076c6fd7fe4f4f7e0a26e4916ce29407d702fbc8684854d8dcfca834"
+  },
+  {
+    "id": "vidsrcbuzz",
+    "name": "VidSrc Buzz",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "VidSrc Buzz embed player (vidsrc.buzz).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/vidsrcbuzz.json",
+    "sha256": "21fec039e20cbda5c34a495a377d1561a2d5bee7a3ae5dc099e2ad136f315955"
+  },
+  {
+    "id": "vidsrcsu",
+    "name": "VidSrc.su",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "VidSrc.su embed player (vidsrc.su).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/vidsrcsu.json",
+    "sha256": "04f0214451347d4194a7b64ed10243badf5ad669048a3f736f5aceb8e7eaa3f8"
+  },
+  {
+    "id": "viduki",
+    "name": "Viduki",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "Viduki embed player (www.viduki.net).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/viduki.json",
+    "sha256": "365acd224bcde21ccd7e6f4698bf4a317a81fcd183b240062c0443b4988117b8"
+  },
+  {
+    "id": "vidzen",
+    "name": "VidZen",
+    "version": "1.0.0",
+    "type": "stream-provider",
+    "author": "flimmer-extensions",
+    "description": "VidZen embed player (vidzen.fun).",
+    "lang": "multi",
+    "manifestURI": "dist/stream/vidzen.json",
+    "sha256": "686ba10df073e689ce6d4c85941ede04bf1cdd1b145616af69d66176a365fcd3"
   },
   {
     "id": "vixsrc",

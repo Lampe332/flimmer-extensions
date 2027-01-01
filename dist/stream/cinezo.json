@@ -1,0 +1,14 @@
+{
+  "id": "cinezo",
+  "name": "Cinezo",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Cinezo embed player (player.cinezo.live). No ads.",
+  "data": {
+    "no_ads": true,
+    "movie": "https://player.cinezo.live/embed/movie/{tmdb}",
+    "tv": "https://player.cinezo.live/embed/tv/{tmdb}/{s}/{e}"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "viduki",
+  "name": "Viduki",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "Viduki embed player (www.viduki.net).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://www.viduki.net/1/movie/{tmdb}",
+    "tv": "https://www.viduki.net/1/tv/{tmdb}/{s}/{e}"
+  }
+}

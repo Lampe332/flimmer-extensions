@@ -1,0 +1,14 @@
+{
+  "id": "vidfast",
+  "name": "VidFast",
+  "version": "1.0.0",
+  "type": "stream-provider",
+  "author": "flimmer-extensions",
+  "lang": "multi",
+  "description": "VidFast embed player (vidfast.vc).",
+  "data": {
+    "no_ads": false,
+    "movie": "https://vidfast.vc/movie/{tmdb}",
+    "tv": "https://vidfast.vc/tv/{tmdb}/{s}/{e}"
+  }
+}
