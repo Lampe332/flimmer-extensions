@@ -1,16 +1,16 @@
 {
   "id": "gokino",
   "name": "GoKino",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "stream-provider",
   "author": "flimmer-extensions",
-  "description": "Experimental. Requires Flimmer 1.5.4 or later. Russian movies. Audio tracks, quality and availability vary by title.",
-  "minAppVersion": "1.5.4",
+  "description": "Experimental. Requires Flimmer 1.5.5 or later. Russian movies and TV episodes. Playback depends on host availability and the selected dub.",
+  "minAppVersion": "1.5.5",
   "lang": "ru",
   "data": {
     "no_ads": false,
     "lookup": "gokino",
     "movie": "https://www.mhub.mx/tmdb/item/video/tmdb:{tmdb}.json?language=ru",
-    "tv": ""
+    "tv": "https://www.mhub.mx/tmdb/item/video/tmdb:{tmdb}:{s}:{e}.json?language=ru"
   }
 }

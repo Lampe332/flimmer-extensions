@@ -1,6 +1,6 @@
 # Flimmer Marketplace
 
-Choose from 25 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. 18 stream providers have links for both movies and TV episodes.
+Choose from 25 stream providers and 10 torrent search extensions for [Flimmer](https://github.com/Lampe332/flimmer) on Windows and Android. Install only the ones you want. 20 stream providers have links for both movies and TV episodes.
 
 ## Add the marketplace
 
@@ -24,12 +24,12 @@ Keep it. Flimmer checks for extension updates daily. In **Settings → Sources**
 
 | What you can open | Providers |
 | --- | --- |
-| Movies and TV episodes | CineSrc, Cinezo, Flicx (experimental), HUHU (experimental), Mapple, PlayAPI, VidCore (vidcore.io), VidFast, VidNest, Vidora.ac, VidPrime, VidRift, VidSrc Buzz, VidSrc.su, Viduki, VidZen, VixSrc, Watchly (experimental) |
-| Movies only | Braflix, EmbedBandit, FrameXTV, GoKino (experimental), KellerKino (experimental), VidRock, Zona-HD (experimental) |
+| Movies and TV episodes | CineSrc, Cinezo, Flicx (experimental), GoKino (experimental), HUHU (experimental), Mapple, PlayAPI, VidCore (vidcore.io), VidFast, VidNest, Vidora.ac, VidPrime, VidRift, VidSrc Buzz, VidSrc.su, Viduki, VidZen, VixSrc, Watchly (experimental), Zona-HD (experimental) |
+| Movies only | Braflix, EmbedBandit, FrameXTV, KellerKino (experimental), VidRock |
 
 Movie-only providers skip TV searches because they cannot reliably select a specific episode. Availability and audio languages vary by title, region and device.
 
-HUHU, KellerKino, GoKino and Zona-HD require Flimmer 1.5.4 or newer. Install them from this marketplace without a separate service. HUHU chooses a German source. The other three use public title metadata from www.mhub.mx to find the film. KellerKino checks the IMDb ID, but automatic playback may fail. GoKino and Zona-HD search in Russian. Check the runtime because some hosts can return a preview.
+Use Flimmer 1.5.5 or newer for all four experimental catalogue providers. HUHU chooses a German source. GoKino and Zona-HD search for Russian movies and episodes and check the runtime to filter out previews. KellerKino is movie-only. If automatic playback fails after an IMDb match, use the link to open the film page. These three title searches use www.mhub.mx. No separate service is required.
 
 [Flicx](https://fli.cx/) links to the [Beamcube player](https://embed.beamcube.top/). The extension requests German subtitles when available and leaves episode changes to Flimmer. The standard Flimmer scanner only receives tracks included in the detected stream.
 

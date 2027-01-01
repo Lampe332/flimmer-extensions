@@ -68,13 +68,13 @@
   {
     "id": "gokino",
     "name": "GoKino",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "type": "stream-provider",
     "author": "flimmer-extensions",
-    "description": "Experimental. Requires Flimmer 1.5.4 or later. Russian movies. Audio tracks, quality and availability vary by title.",
+    "description": "Experimental. Requires Flimmer 1.5.5 or later. Russian movies and TV episodes. Playback depends on host availability and the selected dub.",
     "lang": "ru",
     "manifestURI": "dist/stream/gokino.json",
-    "sha256": "ca51aecacaecd21ccd18ce1208fd8f89fe523fcaa5c93f75710090b2bd70e3f6"
+    "sha256": "76899450cc93a3746a9daa4587d2910c62342c138fc8aa4e0aec44f80638a721"
   },
   {
     "id": "huhu",
@@ -266,13 +266,13 @@
   {
     "id": "zona-hd",
     "name": "Zona-HD",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "type": "stream-provider",
     "author": "flimmer-extensions",
-    "description": "Experimental. Requires Flimmer 1.5.4 or later. Russian movie pages. The scanner may find a preview instead of the full film.",
+    "description": "Experimental. Requires Flimmer 1.5.5 or later. Russian movies and TV episodes. Playback depends on host availability and the selected dub.",
     "lang": "ru",
     "manifestURI": "dist/stream/zona-hd.json",
-    "sha256": "cf0bd4c344aa7f1520d1d51f67180540dcafb47d1b7fcaefab261fe61008f397"
+    "sha256": "e2d916d1a75d226eea93a533396b6b78e40fe6a003ee21891e10fdf57310bba3"
   },
   {
     "id": "animetosho",
